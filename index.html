@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Journey</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Quiet Start Screen -->
+    <div id="start-screen" class="overlay active">
+        <div class="content">
+            <h1 class="fade-in">A moment just for you.</h1>
+            <button id="start-btn" class="glow-button">Start the Journey</button>
+        </div>
+    </div>
+
+    <!-- Celebration Screen -->
+    <div id="celebration-container" class="hidden">
+        <!-- Background Video -->
+        <div class="video-overlay"></div>
+        <video id="bg-video" loop muted playsinline>
+            <source src="video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+
+        <!-- Falling Elements will be injected here via JS -->
+        <div id="celebration-elements"></div>
+
+        <!-- Story Content -->
+        <div id="story-content" class="story-container">
+            <p id="typed-text"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
